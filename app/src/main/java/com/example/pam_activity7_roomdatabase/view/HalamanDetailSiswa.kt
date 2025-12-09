@@ -49,7 +49,8 @@ fun DetailSiswaScreen(
     //navigateToEditItem: (Int) -> Unit,
     navigateBack: () -> Unit,
     modifier: Modifier = Modifier,
-    viewModel: DetailViewModel = viewModel(factory = PenyediaViewModel.factory)
+    viewModel: DetailViewModel = viewModel(factory = PenyediaViewModel.factory),
+    navigateToEditItem: () -> Unit
 ) {
     Scaffold(
         topBar = {

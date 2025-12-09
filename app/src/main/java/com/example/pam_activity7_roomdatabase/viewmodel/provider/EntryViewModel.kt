@@ -1,4 +1,4 @@
-package com.example.pam_activity7_roomdatabase.viewmodel
+package com.example.pam_activity7_roomdatabase.viewmodel.provider
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf

@@ -27,9 +27,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import kotlinx.coroutines.launch
 import com.example.pam_activity7_roomdatabase.R
 import com.example.pam_activity7_roomdatabase.view.route.DestinasiEntry
-import com.example.pam_activity7_roomdatabase.viewmodel.DetailSiswa
-import com.example.pam_activity7_roomdatabase.viewmodel.EntryViewModel
-import com.example.pam_activity7_roomdatabase.viewmodel.UIStateSiswa
+import com.example.pam_activity7_roomdatabase.viewmodel.provider.DetailSiswa
+import com.example.pam_activity7_roomdatabase.viewmodel.provider.EntryViewModel
+import com.example.pam_activity7_roomdatabase.viewmodel.provider.UIStateSiswa
 import com.example.pam_activity7_roomdatabase.viewmodel.provider.PenyediaViewModel
 
 
